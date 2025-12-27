@@ -1,0 +1,27 @@
+/* src/components/Footer.css */
+
+.footer {
+  width: 100%;
+  padding: 20px;
+  background-color: rgba(0, 0, 0, 0.7); /* semi-transparent over background */
+  color: white;
+  text-align: center;
+  position: relative;
+ margin-top: 500px;
+ 
+}
+
+.footer .social-links {
+  margin-top: 10px;
+}
+
+.footer .social-links a {
+  margin: 0 10px;
+  color: #ffffff;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.footer .social-links a:hover {
+  color: #ffd700; /* gold on hover */
+}
